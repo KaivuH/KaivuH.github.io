@@ -281,7 +281,7 @@ article .return {
 }
 .field-notes .brand .plate {
   width: 100%;
-  margin: -3% auto 4%;
+  margin: -3% auto 3%;
 }
 .field-notes .brand img {
   width: 100%;
@@ -433,8 +433,7 @@ article .return {
   background: var(--page);
   isolation: isolate;
 }
-.field-notes .plate img,
-#animals img {
+.field-notes .plate img {
   display: block;
   width: 100%;
   mix-blend-mode: multiply;
@@ -445,26 +444,22 @@ article .return {
   right: 1%;
   bottom: 0;
 }
-.field-notes .heading .ankylosaurus-art {
-  width: 168px;
-  aspect-ratio: 2.22;
-  overflow: hidden;
-}
-.field-notes .heading .ankylosaurus-art img {
-  position: absolute;
-  left: 0;
-  top: -31%;
-  height: auto;
-}
-.field-notes .heading .archaeopteryx-art {
-  width: 152px;
-  bottom: -16px;
+.field-notes .heading :is(.archaeopteryx-art, .anomalocaris-art) {
   background: transparent;
   isolation: auto;
   mix-blend-mode: multiply;
+  right: 0;
+}
+.field-notes .heading .anomalocaris-art {
+  width: 174px;
+  bottom: -1px;
+}
+.field-notes .heading .archaeopteryx-art {
+  width: 184px;
+  bottom: -10px;
 }
 .field-notes .more .auk-art {
-  width: 66px;
+  width: 79px;
   flex-shrink: 0;
 }
 .field-notes .plate:focus-visible {
@@ -662,7 +657,7 @@ article .return {
   color: #655138;
 }
 .field-notes footer .plate {
-  width: 176px;
+  width: min(225px, 75%);
   margin: 0 auto 14px;
 }
 .field-notes footer {
@@ -729,17 +724,17 @@ article .return {
 }
 #animals {
   color: #382b20;
-  width: min(90vw, 510px);
+  width: min(94vw, 930px, max(345px, calc(140dvh - 262px)));
   border: 1px solid #ab997b;
   background: var(--page);
-  padding: 31px 32px 17px;
-  max-height: 90dvh;
+  padding: 14px 14px 7px;
+  max-height: 96dvh;
   box-shadow: 0 14px 72px #30251533;
-  isolation: isolate;
   text-align: center;
+  overscroll-behavior: contain;
 }
 #animals::backdrop {
-  background: #2922155c;
+  background: #29221580;
 }
 #animals button {
   width: 44px;
@@ -750,48 +745,61 @@ article .return {
 }
 #animals .exit {
   position: absolute;
-  right: 4px;
-  top: 4px;
-  font-size: 26px;
+  top: 0;
+  right: 0;
   z-index: 2;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at center, var(--page) 0 47%, transparent 50%);
+}
+#animals .exit:focus-visible {
+  outline-offset: -5px;
+  border-radius: 50%;
 }
 #animals img {
-  height: min(265px, 33dvh);
-  object-fit: contain;
-  margin: 0 auto 3px;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+  margin-bottom: 17px;
+  touch-action: pan-y pinch-zoom;
 }
 #animals h2 {
-  font:
-    550 clamp(25px, 5vw, 30px) / 1.12 Crimson,
-    Georgia,
-    serif;
+  font: 550 clamp(25px, 5vw, 30px) / 1.12 Crimson, Georgia, serif;
   color: #36472c;
   letter-spacing: -0.025em;
-  margin: 0 0 14px;
+  margin: 0 0 8px;
   padding: 0;
   border: 0;
 }
 #animals blockquote {
-  font:
-    italic clamp(21px, 4.7vw, 25px) / 1.24 Crimson,
-    Georgia,
-    serif;
+  font: italic clamp(20px, 2.55vw, 24px) / 1.19 Crimson, Georgia, serif;
   margin: 0 auto;
-  max-width: 30ch;
+  max-width: min(47ch, 96%);
+  min-height: 2.38em;
+  display: grid;
+  align-content: center;
   white-space: pre-line;
   text-wrap: balance;
+}
+#animals #archaeopteryx-quote {
+  max-width: min(66ch, 96%);
+}
+#animals [data-id="auk"] figcaption {
+  container-type: inline-size;
+}
+#animals #auk-quote {
+  font-size: clamp(16px, 5.4cqi, 23px);
+  max-width: 100%;
 }
 .specieslinks {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 3px;
+  margin-top: 2px;
 }
 .specieslinks a {
-  font:
-    400 14px/1.2 Crimson,
-    Georgia,
-    serif;
+  font: 400 14px/1.2 Crimson, Georgia, serif;
   letter-spacing: 0.018em;
   color: #71664f;
   padding: 12px 5px;
@@ -856,11 +864,11 @@ html:has(#animals[open]) {
     font-size: 37px;
   }
   .field-notes .heading .archaeopteryx-art {
-    width: 130px;
-    bottom: -14px;
+    width: 161px;
+    bottom: -8px;
   }
-  .field-notes .heading .ankylosaurus-art {
-    width: 146px;
+  .field-notes .heading .anomalocaris-art {
+    width: 154px;
   }
 }
 @media (max-width: 720px) {
@@ -868,8 +876,8 @@ html:has(#animals[open]) {
     padding-top: 18px;
   }
   .field-notes .brand .plate {
-    width: 178px;
-    margin: -3px auto 6px;
+    width: min(218px, 62vw);
+    margin: -3px auto 5px;
   }
   .field-notes .brand .name {
     font-size: 27px;
@@ -922,16 +930,15 @@ html:has(#animals[open]) {
     font-size: 32px;
     padding-top: 15px;
   }
-  .field-notes .heading .ankylosaurus-art {
-    width: clamp(100px, 32%, 125px);
+  .field-notes .heading .anomalocaris-art {
+    width: clamp(112px, 38%, 142px);
   }
   .field-notes .heading .archaeopteryx-art {
-    width: 29%;
-    max-width: 112px;
-    bottom: max(-12px, -3vw);
+    width: clamp(117px, 41%, 150px);
+    bottom: -6px;
   }
   .field-notes .more .auk-art {
-    width: 56px;
+    width: 66px;
   }
   .field-notes .more div {
     font-size: 17px;
@@ -968,20 +975,51 @@ html:has(#animals[open]) {
     font-size: 20px;
   }
   #animals {
-    padding: 35px 14px 10px;
+    padding: 8px 8px 4px;
   }
   #animals img {
-    height: min(53vw, 31dvh, 250px);
-    margin-bottom: 4px;
-  }
-  #animals h2 {
-    margin-bottom: 10px;
+    margin-bottom: 14px;
   }
   #animals blockquote {
-    padding: 0 5px;
+    max-width: min(45ch, 95%);
   }
   .specieslinks a {
     font-size: 13px;
+  }
+}
+@media (max-width: 488px) {
+  #animals blockquote {
+    min-height: 3.57em;
+    font-size: 19px;
+  }
+}
+@media (max-height: 545px) and (min-aspect-ratio: 1.34) {
+  #animals {
+    width: min(96vw, 1020px);
+    padding: 9px;
+  }
+  #animals figure:not([hidden]) {
+    display: grid;
+    grid-template-columns: min(55%, 125dvh) 1fr;
+    align-items: center;
+    gap: 9px;
+  }
+  #animals figure[data-id="auk"]:not([hidden]) {
+    grid-template-columns: min(55%, 125dvh, max(40%, 100% - 282px)) 1fr;
+  }
+  #animals img {
+    margin: 0;
+  }
+  #animals h2 {
+    font-size: 24px;
+  }
+  #animals blockquote {
+    font-size: 18px;
+    max-width: min(29ch, 96%);
+    min-height: 4.76em;
+  }
+  #animals figcaption {
+    padding-top: 22px;
   }
 }
 @media (max-width: 380px) {
@@ -995,17 +1033,6 @@ html:has(#animals[open]) {
   .field-notes .filters a {
     font-size: 14px;
   }
-  .field-notes .heading .archaeopteryx-art {
-    width: 25%;
-  }
-}
-.field-notes .heading .archaeopteryx-art {
-  background: var(--page);
-  mix-blend-mode: normal;
-  isolation: isolate;
-  bottom: 0;
-  aspect-ratio: 1.795;
-  overflow: hidden;
 }
 .field-notes .shelf .publication {
   text-decoration: none;

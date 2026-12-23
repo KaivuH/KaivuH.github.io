@@ -11,7 +11,16 @@ const version = (file) => createHash('sha256').update(readFileSync(file)).digest
 const links = json('links')
 const research = json('research')
 const writing = json('writing')
-const animals = json('animals')
+const artUrl = (name) => {
+  const file = `assets/art/${name}.webp`
+  return `/${file}?v=${version(file)}`
+}
+const animals = json('animals').map((animal) => ({
+  ...animal,
+  drawing: artUrl(`${animal.id}-small`),
+  painting: artUrl(animal.id),
+}))
+const [lead, researchArt] = animals
 const [opening, education, interests, previous] = read('content/about.txt').split(/\n\n+/)
 const escape = (text) =>
   text
@@ -56,16 +65,16 @@ const summaryLinks = [
 
 function plate(id) {
   const a = animals.find((item) => item.id === id)
-  const first = id === 'anomalocaris'
-  return `<a class="plate ${first ? '' : 'side '}${id}-art" data-animal="${id}" href="/assets/art/${id}.webp" aria-label="View ${a.name}">
-     <img src="/assets/art/${id}-small.webp" alt="${a.name}" width="${a.width}" height="${a.height}" ${first ? 'fetchpriority="high"' : 'loading="lazy"'}>
+  const first = a === lead
+  return `<a class="plate ${first ? '' : 'side '}${id}-art" data-animal="${id}" href="${a.painting}" aria-label="View ${a.name}">
+     <img src="${a.drawing}" alt="${escape(a.short)}" width="${a.width}" height="${a.height}" ${first ? 'fetchpriority="high"' : 'loading="lazy"'}>
     </a>`
 }
 function sidebar(home) {
   const nameTag = home ? 'h1' : 'div'
   return `<aside>
    <div class="brand">
-    ${plate('anomalocaris')}
+    ${plate(lead.id)}
     <${nameTag} class="name"><a href="/">Kaivu Hariharan</a></${nameTag}>
    </div>
    <nav aria-label="Main">
@@ -129,7 +138,7 @@ function publication({ title, org, date, post, site, paper, format, highlight, t
 }
 function studies() {
   return `<section id="research" class="shelf" aria-labelledby="research-title">
-    <div class="heading"><h2 id="research-title">Research</h2>${plate('ankylosaurus')}</div>
+    <div class="heading"><h2 id="research-title">Research</h2>${plate(researchArt.id)}</div>
     ${filters('Research', 'papers', { research: 'Highlights', 'research-all': 'All research', 'research-posts': 'Research posts', 'research-papers': 'Papers' }, out(links.scholar, 'Google Scholar' + up))}
     <div id="papers">
      ${research.map(publication).join('\n     ')}
@@ -218,8 +227,8 @@ function storyPage(story, next) {
 }
 function gallery() {
   const figures = animals.map(
-    ({ id, name, quote, author, work, source }) => `<figure data-id="${id}" hidden>
-    <img data-src="/assets/art/${id}.webp" alt="${name}">
+    ({ id, name, quote, author, work, source, alt, painting }) => `<figure data-id="${id}" hidden>
+    <img data-src="${painting}" alt="${escape(alt)}" width="1536" height="1024">
     <figcaption>
      <h2 id="${id}-name">${name}</h2>
      <blockquote id="${id}-quote" cite="${escape(source)}">“${escape(quote)}”</blockquote>
@@ -254,9 +263,9 @@ function page(content, story) {
   <meta property="og:description" content="${description}">
   <meta property="og:type" content="${story ? 'article' : 'website'}">
   <meta property="og:url" content="${url}">
-  <meta property="og:image" content="https://kaivu.org/assets/art/anomalocaris.webp">
-  <meta property="og:image:alt" content="Anomalocaris">
-  <link rel="icon" href="/assets/art/anomalocaris-small.webp" type="image/webp">
+  <meta property="og:image" content="https://kaivu.org${lead.painting}">
+  <meta property="og:image:alt" content="${escape(lead.alt)}">
+  <link rel="icon" href="${lead.drawing}" type="image/webp">
   <link rel="preload" href="/assets/fonts/crimson-pro-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=${version('styles.css')}">
   <script src="/script.js?v=${version('script.js')}" defer></script>

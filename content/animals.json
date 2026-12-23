@@ -1,43 +1,51 @@
 [
   {
-    "id": "anomalocaris",
-    "name": "Anomalocaris",
+    "id": "ankylosaurus",
+    "name": "Ankylosaurus",
     "quote": "It is advisable to look from the tide pool to the stars and then back to the tide pool again.",
     "author": "John Steinbeck",
     "work": "The Log from the Sea of Cortez",
     "source": "https://ucanr.edu/sites/default/files/2020-06/328329.pdf#page=1",
-    "width": 640,
-    "height": 320
+    "width": 900,
+    "height": 409,
+    "short": "Ankylosaurus pausing before a sip",
+    "alt": "An Ankylosaurus leans down from a stony bank, its beak just above its reflection in a still lake. A wooded island lies in the distance."
   },
   {
-    "id": "ankylosaurus",
-    "name": "Ankylosaurus",
+    "id": "anomalocaris",
+    "name": "Anomalocaris",
     "quote": "Nothing is built on stone; all is built on sand, but we must build as if the sand were stone.",
     "author": "Jorge Luis Borges",
     "work": "Fragments from an Apocryphal Gospel, 41",
     "source": "https://currents.dwrl.utexas.edu/fall01/luesebrink/whain1.html",
-    "width": 400,
-    "height": 267
+    "width": 600,
+    "height": 300,
+    "short": "Anomalocaris over ripples in the sand",
+    "alt": "Under a pale, rippled surface, a teal and ochre Anomalocaris glides just above the ridges of the seabed."
   },
   {
     "id": "archaeopteryx",
     "name": "Archaeopteryx",
-    "quote": "Non sponte sequor.",
-    "author": "Virgil",
-    "work": "Aeneid, IV.361",
-    "source": "https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-iv-331-361",
-    "width": 400,
-    "height": 267
+    "quote": "Great was that chase with the hounds for the unattainable meaning of\n    the world.",
+    "author": "Czesław Miłosz",
+    "work": "Winter, translated by Czesław Miłosz and Robert Hass",
+    "source": "https://blog.loa.org/2012/10/jane-hirshfield-on-czesaw-miosz.html",
+    "width": 600,
+    "height": 292,
+    "short": "Archaeopteryx poised on a branch",
+    "alt": "A rust-throated Archaeopteryx leans into the wind above a chain of pale islands. A few small feathers lift away."
   },
   {
     "id": "auk",
     "name": "Great auk",
-    "quote": "It was evening all afternoon.",
-    "author": "Wallace Stevens",
-    "work": "Thirteen Ways of Looking at a Blackbird",
-    "source": "https://poets.org/poem/thirteen-ways-looking-blackbird",
-    "width": 180,
-    "height": 180
+    "quote": "I lost two cities, lovely ones. And, vaster,\nsome realms I owned, two rivers, a continent.\nI miss them, but it wasn’t a disaster.",
+    "author": "Elizabeth Bishop",
+    "work": "One Art",
+    "source": "https://poets.org/poem/one-art",
+    "width": 300,
+    "height": 300,
+    "short": "Great auk on a rocky shore",
+    "alt": "A solitary great auk bows its head toward a line of foam on dark volcanic rock. A headland fades into the grey sky."
   },
   {
     "id": "thylacine",
@@ -46,7 +54,9 @@
     "author": "Louise Glück",
     "work": "The Wild Iris",
     "source": "https://www.stereoma-sa.gr/en/p/poetry/the-wild-iris/",
-    "width": 400,
-    "height": 200
+    "width": 660,
+    "height": 289,
+    "short": "Thylacine resting in grass",
+    "alt": "A reclining thylacine turns its head toward open grassland. A stem of dry grass rests across one forepaw."
   }
 ]

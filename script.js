@@ -60,6 +60,20 @@ function enableGallery(dialog) {
       dialog.showModal()
     })
   }
+  // A horizontal swipe on the painting changes the page. Leave pinch and scroll to the browser.
+  let start
+  dialog.addEventListener('touchstart', (event) => {
+    start = event.touches.length === 1 && event.target.matches('img') ? event.touches[0] : null
+  }, { passive: true })
+  dialog.addEventListener('touchcancel', () => { start = null })
+  dialog.addEventListener('touchend', (event) => {
+    if (!start) return
+    const finish = event.changedTouches[0]
+    const dx = finish.clientX - start.clientX
+    const dy = finish.clientY - start.clientY
+    start = null
+    if (Math.abs(dx) > Math.max(45, 1.6 * Math.abs(dy))) turn(dx < 0 ? 1 : -1)
+  }, { passive: true })
   dialog.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault()
