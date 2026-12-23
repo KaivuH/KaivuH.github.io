@@ -3,20 +3,23 @@
     "title": "Takeaways from practicing incident investigation",
     "org": "METR",
     "date": "Dec 2026",
-    "post": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
+    "post": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+    "thread": "https://x.com/lenishor/status/2127902585579565373"
   },
   {
     "title": "Measuring alignment eval tells",
     "org": "METR",
     "date": "Nov 2026",
-    "post": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
+    "post": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/",
+    "thread": "https://x.com/uzpg_/status/2123150633805267024"
   },
   {
     "title": "Introducing Echo, a writing model",
     "org": "Fulcrum",
     "date": "Sep 2026",
     "post": "https://echo.fulcrum.inc/#post",
-    "highlight": true
+    "highlight": true,
+    "thread": "https://x.com/fulcrum_inc/status/2105416317834817871"
   },
   {
     "title": "Model ethology for understanding average case alignment",
@@ -34,19 +37,22 @@
     "title": "Fable is SOTA at CIFAR Speedrun (& specification gaming)",
     "org": "Fulcrum",
     "date": "Jul 2026",
-    "post": "https://fulcrum.inc/2026/07/09/fable-cifar-speedrun.html"
+    "post": "https://fulcrum.inc/2026/07/09/fable-cifar-speedrun.html",
+    "thread": "https://x.com/fulcrum_inc/status/2075347075638903204"
   },
   {
     "title": "Agents are under-elicited",
     "org": "Fulcrum",
     "date": "Jun 2026",
-    "post": "https://fulcrum.inc/2026/06/12/agents-are-under-elicited.html"
+    "post": "https://fulcrum.inc/2026/06/12/agents-are-under-elicited.html",
+    "thread": "https://x.com/uzpg_/status/2067051816437870850"
   },
   {
     "title": "Inverse Rubric Optimization",
     "org": "Fulcrum",
     "date": "Jun 2026",
-    "post": "https://fulcrum.inc/2026/06/09/inverse-rubric-optimization.html"
+    "post": "https://fulcrum.inc/2026/06/09/inverse-rubric-optimization.html",
+    "thread": "https://x.com/uzpg_/status/2064880338334257340"
   },
   {
     "title": "Tracking Difficulty with Feature Portfolios",
@@ -65,14 +71,16 @@
     "org": "COLM",
     "date": "2026",
     "paper": "https://proceedings.colm.cc/paper_files/paper/2026/hash/3b36fee06b8c4d66314122998a2f8ac0-Abstract-Conference.html",
-    "highlight": true
+    "highlight": true,
+    "thread": "https://x.com/DKryvosheieva/status/2046693427547373648"
   },
   {
     "title": "Breakpoint",
     "org": "COLM",
     "date": "2025",
     "paper": "https://proceedings.colm.cc/paper_files/paper/2025/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html",
-    "highlight": true
+    "highlight": true,
+    "thread": "https://x.com/uzpg_/status/1929970201036275969"
   },
   {
     "title": "Towards transparent representations",
@@ -87,7 +95,8 @@
     "date": "2024",
     "post": "https://www.lesswrong.com/posts/YsCRXZYr5DcJ84XHq/me-myself-and-ai-the-situational-awareness-dataset-sad-for",
     "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html",
-    "highlight": true
+    "highlight": true,
+    "thread": "https://x.com/OwainEvans_UK/status/1810353892120736058"
   },
   {
     "title": "Between the Bars",
@@ -107,7 +116,8 @@
     "org": "NeurIPS",
     "date": "2023",
     "site": "https://benchmarking-interpretability.csail.mit.edu/",
-    "paper": "https://arxiv.org/abs/2302.10894"
+    "paper": "https://arxiv.org/abs/2302.10894",
+    "thread": "https://x.com/StephenLCasper/status/1706277431219462227"
   },
   {
     "title": "Diagnostics for Deep Neural Networks with Automated Copy/Paste Attacks",

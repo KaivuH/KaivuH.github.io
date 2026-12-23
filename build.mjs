@@ -109,9 +109,11 @@ function filters(section, list, views, more = '') {
      ${more}
     </div>`
 }
-function publication({ title, org, date, post, site, paper, format, highlight }) {
+function publication({ title, org, date, post, site, paper, format, highlight, thread }) {
   const primary = post || site || paper
   const label = format || (post ? 'Research post' : site ? 'Project site' : 'Paper')
+  if (thread) assert.match(thread, /^https:\/\/x\.com\/\w+\/status\/\d+$/, 'Invalid thread for ' + title)
+  const byline = thread && 'Thread on X by @' + new URL(thread).pathname.split('/')[1]
   const views = [highlight && 'research', post && 'research-posts', paper && 'research-papers'].filter(
     Boolean,
   )
@@ -121,6 +123,7 @@ function publication({ title, org, date, post, site, paper, format, highlight })
        <span class="format">${label}${up}</span>
       </a>
       ${paper && paper !== primary ? `<a class="format" href="${escape(paper)}" ${external} aria-label="${escape(title)}, Paper (${org})">Paper${up}</a>` : ''}
+      ${thread ? `<a class="format thread" href="${escape(thread)}" ${external} title="${byline}" aria-label="${escape(title)}, ${byline}">Thread${up}</a>` : ''}
       <small>${escape(org)} · ${date}</small>
      </div>`
 }
