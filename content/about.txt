@@ -1,4 +1,4 @@
-I work on alignment science and embedded alignment assessments at METR. Before that, I co-founded Fulcrum.
+I work on alignment science at METR. Before that, I co-founded Fulcrum.
 
 I did my undergrad and master’s in math and computer science at MIT, where I was advised by Jacob Andreas. My research there focused on interpretability, data attribution, robustness, and evals.
 
