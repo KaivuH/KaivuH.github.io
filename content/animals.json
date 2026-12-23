@@ -1,0 +1,52 @@
+[
+  {
+    "id": "anomalocaris",
+    "name": "Anomalocaris",
+    "quote": "It is advisable to look from the tide pool to the stars and then back to the tide pool again.",
+    "author": "John Steinbeck",
+    "work": "The Log from the Sea of Cortez",
+    "source": "https://ucanr.edu/sites/default/files/2020-06/328329.pdf#page=1",
+    "width": 640,
+    "height": 320
+  },
+  {
+    "id": "ankylosaurus",
+    "name": "Ankylosaurus",
+    "quote": "Nothing is built on stone; all is built on sand, but we must build as if the sand were stone.",
+    "author": "Jorge Luis Borges",
+    "work": "Fragments from an Apocryphal Gospel, 41",
+    "source": "https://currents.dwrl.utexas.edu/fall01/luesebrink/whain1.html",
+    "width": 400,
+    "height": 267
+  },
+  {
+    "id": "archaeopteryx",
+    "name": "Archaeopteryx",
+    "quote": "Non sponte sequor.",
+    "author": "Virgil",
+    "work": "Aeneid, IV.361",
+    "source": "https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-iv-331-361",
+    "width": 400,
+    "height": 267
+  },
+  {
+    "id": "auk",
+    "name": "Great auk",
+    "quote": "It was evening all afternoon.",
+    "author": "Wallace Stevens",
+    "work": "Thirteen Ways of Looking at a Blackbird",
+    "source": "https://poets.org/poem/thirteen-ways-looking-blackbird",
+    "width": 180,
+    "height": 180
+  },
+  {
+    "id": "thylacine",
+    "name": "Thylacine",
+    "quote": "Hear me out: that which you call death\nI remember.",
+    "author": "Louise Glück",
+    "work": "The Wild Iris",
+    "source": "https://www.stereoma-sa.gr/en/p/poetry/the-wild-iris/",
+    "width": 400,
+    "height": 200
+  }
+]

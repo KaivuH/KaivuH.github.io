@@ -1,26 +1,9 @@
-kaivu
+I work on alignment science and embedded alignment assessments at METR. Before that, I co-founded Fulcrum.
 
-I work on alignment science at METR.
-https://metr.org/
+I did my undergrad and master’s in math and computer science at MIT, where I was advised by Jacob Andreas. My research there focused on interpretability, data attribution, robustness, and evals.
 
-I studied math & computer science at MIT, where I was
-advised by Jacob Andreas. I thought about interpretability,
-data attribution, robustness, and evals.
-
-I'm interested in biology, mathematics, the history of
-science, writing, and tennis.
-
----
+I’m interested in biology, mathematics, the history of science, writing, and tennis.
 
 Previously:
-- Cofounded Fulcrum
 - Cofounded MAIA @ MIT
 - Remix Resident @ Redwood Research
-
----
-
-kaivu@fulcrum.inc
-https://twitter.com/kaivuhariharan
-https://github.com/KaivuH
-https://scholar.google.com/citations?user=JXNx9pQAAAAJ
-https://immortalcoils.substack.com

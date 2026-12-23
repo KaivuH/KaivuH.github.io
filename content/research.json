@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Takeaways from practicing incident investigation",
+    "org": "METR",
+    "date": "Dec 2026",
+    "post": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+    "highlight": true
+  },
+  {
+    "title": "Measuring alignment eval tells",
+    "org": "METR",
+    "date": "Nov 2026",
+    "post": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
+  },
+  {
+    "title": "Introducing Echo, a writing model",
+    "org": "Fulcrum",
+    "date": "Sep 2026",
+    "post": "https://echo.fulcrum.inc/#post",
+    "highlight": true
+  },
+  {
+    "title": "Model ethology for understanding average case alignment",
+    "org": "LessWrong",
+    "date": "Sep 2026",
+    "post": "https://www.lesswrong.com/posts/iQbkb9yXH5ATLa6br/model-ethology-for-understanding-average-case-alignment"
+  },
+  {
+    "title": "Pathologies in Agent Reasoning",
+    "org": "Fulcrum",
+    "date": "Jul 2026",
+    "post": "https://fulcrum.inc/2026/07/28/pathologies-in-agent-reasoning.html"
+  },
+  {
+    "title": "Fable is SOTA at CIFAR Speedrun (& specification gaming)",
+    "org": "Fulcrum",
+    "date": "Jul 2026",
+    "post": "https://fulcrum.inc/2026/07/09/fable-cifar-speedrun.html"
+  },
+  {
+    "title": "Agents are under-elicited",
+    "org": "Fulcrum",
+    "date": "Jun 2026",
+    "post": "https://fulcrum.inc/2026/06/12/agents-are-under-elicited.html"
+  },
+  {
+    "title": "Inverse Rubric Optimization",
+    "org": "Fulcrum",
+    "date": "Jun 2026",
+    "post": "https://fulcrum.inc/2026/06/09/inverse-rubric-optimization.html"
+  },
+  {
+    "title": "Tracking Difficulty with Feature Portfolios",
+    "org": "LessWrong",
+    "date": "May 2026",
+    "post": "https://www.lesswrong.com/posts/BfhyJFyMGZL3ughc4/tracking-difficulty-with-feature-portfolios"
+  },
+  {
+    "title": "Benchmarking Real Work",
+    "org": "LessWrong",
+    "date": "May 2026",
+    "post": "https://www.lesswrong.com/posts/NbDjD47u6WmthgiDC/benchmarking-real-work"
+  },
+  {
+    "title": "Agent Psychometrics",
+    "org": "COLM",
+    "date": "2026",
+    "paper": "https://proceedings.colm.cc/paper_files/paper/2026/hash/3b36fee06b8c4d66314122998a2f8ac0-Abstract-Conference.html",
+    "highlight": true
+  },
+  {
+    "title": "Breakpoint",
+    "org": "COLM",
+    "date": "2025",
+    "paper": "https://proceedings.colm.cc/paper_files/paper/2025/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html",
+    "highlight": true
+  },
+  {
+    "title": "Towards transparent representations",
+    "org": "MIT",
+    "format": "Thesis",
+    "date": "2025",
+    "paper": "https://dspace.mit.edu/entities/publication/872284a5-11f7-43ac-87aa-44c8dc3fdf54"
+  },
+  {
+    "title": "Me, Myself, and AI",
+    "org": "NeurIPS",
+    "date": "2024",
+    "post": "https://www.lesswrong.com/posts/YsCRXZYr5DcJ84XHq/me-myself-and-ai-the-situational-awareness-dataset-sad-for",
+    "paper": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html",
+    "highlight": true
+  },
+  {
+    "title": "Between the Bars",
+    "org": "OpenReview",
+    "date": "2024",
+    "paper": "https://openreview.net/forum?id=i0tMl7ECsW"
+  },
+  {
+    "title": "Forbidden Facts",
+    "org": "arXiv",
+    "date": "2023",
+    "post": "https://www.lesswrong.com/posts/Ei8q37PB3cAky6kaK/takeaways-from-a-mechanistic-interpretability-project-on",
+    "paper": "https://arxiv.org/abs/2312.08793"
+  },
+  {
+    "title": "Red Teaming Deep Neural Networks with Feature Synthesis Tools",
+    "org": "NeurIPS",
+    "date": "2023",
+    "site": "https://benchmarking-interpretability.csail.mit.edu/",
+    "paper": "https://arxiv.org/abs/2302.10894"
+  },
+  {
+    "title": "Diagnostics for Deep Neural Networks with Automated Copy/Paste Attacks",
+    "org": "arXiv",
+    "date": "2022",
+    "paper": "https://arxiv.org/abs/2211.10024"
+  }
+]

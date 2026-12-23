@@ -1,0 +1,55 @@
+{
+  "highlights": [
+    "post-memoriam",
+    "the-apparition",
+    "2132512785498333561"
+  ],
+  "stories": [
+    {
+      "slug": "black-lace-weaver",
+      "type": "Poem",
+      "url": "https://immortalcoils.substack.com/p/the-black-lace-weaver-spider"
+    },
+    {
+      "slug": "the-apparition",
+      "type": "Fiction",
+      "url": "https://immortalcoils.substack.com/p/the-apparition"
+    },
+    {
+      "slug": "post-memoriam",
+      "type": "Poem",
+      "url": "https://immortalcoils.substack.com/p/post-memoriam"
+    },
+    {
+      "slug": "waking-dreams",
+      "type": "Poem",
+      "url": "https://immortalcoils.substack.com/p/the-waking-dreams-of-a-barista-in"
+    }
+  ],
+  "essays": [
+    {
+      "title": "The bitter lesson for software",
+      "org": "Essay",
+      "date": "Mar 2026",
+      "post": "https://www.lesswrong.com/posts/qfAznbsRAPjyb7ami/the-bitter-lesson-for-software"
+    },
+    {
+      "title": "AI agents and painted facades",
+      "org": "Essay",
+      "date": "Aug 2025",
+      "post": "https://www.lesswrong.com/posts/jZeEq5sKeAMf7fCi8/ai-agents-and-painted-facades"
+    }
+  ],
+  "tweets": [
+    {
+      "id": "2132512785498333561",
+      "date": "Dec 2026",
+      "text": "Some pieces I recommended to a non ml background friend of mine trying to get a sense of my views…"
+    },
+    {
+      "id": "2030106130945565179",
+      "date": "Mar 2026",
+      "text": "SO(3)/SO(2) obama: uhhh let me be sphere"
+    }
+  ]
+}

@@ -1,59 +1,351 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>kaivu.py</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <div class="window">
-    <div class="titlebar">
-      <div class="titlebar-title">kaivu — ~/projects/self</div>
-      <button class="theme-toggle" onclick="toggleTheme()">◐ theme</button>
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaivu Hariharan</title>
+  <meta name="description" content="I work on alignment science and embedded alignment assessments at METR. Before that, I co-founded Fulcrum.">
+  <meta name="author" content="Kaivu Hariharan">
+  <meta name="theme-color" content="#faf6e9">
+  <link rel="canonical" href="https://kaivu.org/">
+  <meta property="og:title" content="Kaivu Hariharan">
+  <meta property="og:description" content="I work on alignment science and embedded alignment assessments at METR. Before that, I co-founded Fulcrum.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kaivu.org/">
+  <meta property="og:image" content="https://kaivu.org/assets/art/anomalocaris.webp">
+  <meta property="og:image:alt" content="Anomalocaris">
+  <link rel="icon" href="/assets/art/anomalocaris-small.webp" type="image/webp">
+  <link rel="preload" href="/assets/fonts/crimson-pro-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=6d04cfe252">
+  <script src="/script.js?v=33fed51085" defer></script>
+ </head>
+ <body class="field-notes" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="site">
+  <aside>
+   <div class="brand">
+    <a class="plate anomalocaris-art" data-animal="anomalocaris" href="/assets/art/anomalocaris.webp" aria-label="View Anomalocaris">
+     <img src="/assets/art/anomalocaris-small.webp" alt="Anomalocaris" width="640" height="320" fetchpriority="high">
+    </a>
+    <h1 class="name"><a href="/">Kaivu Hariharan</a></h1>
+   </div>
+   <nav aria-label="Main">
+    <a href="/#research">Research</a>
+    <a href="/#writing">Writing</a>
+    <hr>
+    <div class="profiles">
+     <a title="X" href="https://x.com/KaivuHariharan" target="_blank" rel="noopener"><img class="profile-icon twitter" src="/assets/profiles/x.png" width="22" height="22" alt="X"></a>
+     <a title="Google Scholar" href="https://scholar.google.com/citations?user=JXNx9pQAAAAJ" target="_blank" rel="noopener"><img class="profile-icon scholar" src="/assets/profiles/scholar.ico" width="22" height="22" alt="Google Scholar"></a>
+     <a title="GitHub" href="https://github.com/KaivuH" target="_blank" rel="noopener"><img class="profile-icon github" src="/assets/profiles/github.svg" width="22" height="22" alt="GitHub"></a>
+     <a title="LessWrong" href="https://www.lesswrong.com/users/kaivu" target="_blank" rel="noopener"><img class="profile-icon lesswrong" src="/assets/profiles/lesswrong.ico" width="22" height="22" alt="LessWrong"></a>
+     <a title="Substack" href="https://immortalcoils.substack.com" target="_blank" rel="noopener"><img class="profile-icon substack" src="/assets/profiles/substack.png" width="22" height="22" alt="Substack"></a>
     </div>
-
-    <div class="main-container">
-      <div class="sidebar">
-        <div class="sidebar-header">
-          <span>Explorer</span>
-        </div>
-        <div class="file-tree" id="fileTree"></div>
-      </div>
-
-      <div class="editor-container">
-        <div class="tabs" id="tabsContainer">
-          <!-- Tabs are dynamically created -->
-        </div>
-
-        <div class="editor">
-          <div class="line-numbers" id="lineNumbers"></div>
-          <div class="code" id="codeContainer">
-            <!-- Code content is dynamically created -->
-          </div>
-        </div>
-
-        <div class="terminal-resize" id="terminalResize"></div>
-        <div class="statusbar" onclick="toggleTerminal()">
-          <span>▸ Terminal</span>
-          <span id="statusFileType">Python · UTF-8</span>
-        </div>
-
-        <div class="terminal" id="terminal">
-          <div class="terminal-body">
-            <div class="terminal-output" id="terminalOutput">
-              <div class="success">Welcome. Type 'help' for commands.</div>
-            </div>
-            <div class="terminal-input-line">
-              <span class="terminal-prompt">~$</span>
-              <input type="text" class="terminal-input" id="terminalInput" placeholder="type a command...">
-            </div>
-          </div>
-        </div>
-      </div>
+   </nav>
+  </aside>
+  <main id="main">
+   <div class="intro">
+    <p><span class="greeting">Hi, I’m Kaivu<span>!</span></span> I work on alignment science and embedded alignment assessments at <a href="https://metr.org/" target="_blank" rel="noopener">METR</a>. Before that, I <span class="nowrap">co-founded</span> <a href="https://echo.fulcrum.inc/" target="_blank" rel="noopener">Fulcrum</a>.</p>
+    <p>I did my undergrad and master’s in math and computer science at MIT, where I was advised by <a href="https://lingo.csail.mit.edu/" target="_blank" rel="noopener">Jacob Andreas</a>. My research there focused on interpretability, data attribution, robustness, and evals.</p>
+    <p>I’m interested in biology, mathematics, the history of science, writing, and tennis.</p>
+   </div>
+   <details class="previous">
+    <summary>Previously</summary>
+    <ul><li>Cofounded MAIA @ MIT</li><li>Remix Resident @ Redwood Research</li></ul>
+   </details>
+   <section id="research" class="shelf" aria-labelledby="research-title">
+    <div class="heading"><h2 id="research-title">Research</h2><a class="plate side ankylosaurus-art" data-animal="ankylosaurus" href="/assets/art/ankylosaurus.webp" aria-label="View Ankylosaurus">
+     <img src="/assets/art/ankylosaurus-small.webp" alt="Ankylosaurus" width="400" height="267" loading="lazy">
+    </a></div>
+    <div class="filters" role="group" aria-label="Research selection" hidden>
+     <button type="button" data-view="research" aria-controls="papers" aria-pressed="true">Highlights</button>
+     <button type="button" data-view="research-all" aria-controls="papers" aria-pressed="false">All research</button>
+     <button type="button" data-view="research-posts" aria-controls="papers" aria-pressed="false">Research posts</button>
+     <button type="button" data-view="research-papers" aria-controls="papers" aria-pressed="false">Papers</button>
+     <a href="https://scholar.google.com/citations?user=JXNx9pQAAAAJ" target="_blank" rel="noopener">Google Scholar<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </div>
+    <div id="papers">
+     <div class="publication study" data-views="research research-posts">
+      <a class="study-main" href="https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/" target="_blank" rel="noopener" aria-label="Takeaways from practicing incident investigation, Research post">
+       <span class="study-title">Takeaways from practicing incident investigation</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>METR · Dec 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/" target="_blank" rel="noopener" aria-label="Measuring alignment eval tells, Research post">
+       <span class="study-title">Measuring alignment eval tells</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>METR · Nov 2026</small>
+     </div>
+     <div class="publication study" data-views="research research-posts">
+      <a class="study-main" href="https://echo.fulcrum.inc/#post" target="_blank" rel="noopener" aria-label="Introducing Echo, a writing model, Research post">
+       <span class="study-title">Introducing Echo, a writing model</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>Fulcrum · Sep 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://www.lesswrong.com/posts/iQbkb9yXH5ATLa6br/model-ethology-for-understanding-average-case-alignment" target="_blank" rel="noopener" aria-label="Model ethology for understanding average case alignment, Research post">
+       <span class="study-title">Model ethology for understanding average case alignment</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>LessWrong · Sep 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://fulcrum.inc/2026/07/28/pathologies-in-agent-reasoning.html" target="_blank" rel="noopener" aria-label="Pathologies in Agent Reasoning, Research post">
+       <span class="study-title">Pathologies in Agent Reasoning</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>Fulcrum · Jul 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://fulcrum.inc/2026/07/09/fable-cifar-speedrun.html" target="_blank" rel="noopener" aria-label="Fable is SOTA at CIFAR Speedrun (&amp; specification gaming), Research post">
+       <span class="study-title">Fable is SOTA at CIFAR Speedrun (&amp; specification gaming)</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>Fulcrum · Jul 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://fulcrum.inc/2026/06/12/agents-are-under-elicited.html" target="_blank" rel="noopener" aria-label="Agents are under-elicited, Research post">
+       <span class="study-title">Agents are under-elicited</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>Fulcrum · Jun 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://fulcrum.inc/2026/06/09/inverse-rubric-optimization.html" target="_blank" rel="noopener" aria-label="Inverse Rubric Optimization, Research post">
+       <span class="study-title">Inverse Rubric Optimization</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>Fulcrum · Jun 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://www.lesswrong.com/posts/BfhyJFyMGZL3ughc4/tracking-difficulty-with-feature-portfolios" target="_blank" rel="noopener" aria-label="Tracking Difficulty with Feature Portfolios, Research post">
+       <span class="study-title">Tracking Difficulty with Feature Portfolios</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>LessWrong · May 2026</small>
+     </div>
+     <div class="publication study" data-views="research-posts">
+      <a class="study-main" href="https://www.lesswrong.com/posts/NbDjD47u6WmthgiDC/benchmarking-real-work" target="_blank" rel="noopener" aria-label="Benchmarking Real Work, Research post">
+       <span class="study-title">Benchmarking Real Work</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>LessWrong · May 2026</small>
+     </div>
+     <div class="publication study" data-views="research research-papers">
+      <a class="study-main" href="https://proceedings.colm.cc/paper_files/paper/2026/hash/3b36fee06b8c4d66314122998a2f8ac0-Abstract-Conference.html" target="_blank" rel="noopener" aria-label="Agent Psychometrics, Paper">
+       <span class="study-title">Agent Psychometrics</span><b aria-hidden="true"></b>
+       <span class="format">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>COLM · 2026</small>
+     </div>
+     <div class="publication study" data-views="research research-papers">
+      <a class="study-main" href="https://proceedings.colm.cc/paper_files/paper/2025/hash/0147d967a5db3b8dde08d2a327b24568-Abstract-Conference.html" target="_blank" rel="noopener" aria-label="Breakpoint, Paper">
+       <span class="study-title">Breakpoint</span><b aria-hidden="true"></b>
+       <span class="format">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>COLM · 2025</small>
+     </div>
+     <div class="publication study" data-views="research-papers">
+      <a class="study-main" href="https://dspace.mit.edu/entities/publication/872284a5-11f7-43ac-87aa-44c8dc3fdf54" target="_blank" rel="noopener" aria-label="Towards transparent representations, Thesis">
+       <span class="study-title">Towards transparent representations</span><b aria-hidden="true"></b>
+       <span class="format">Thesis<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>MIT · 2025</small>
+     </div>
+     <div class="publication study" data-views="research research-posts research-papers">
+      <a class="study-main" href="https://www.lesswrong.com/posts/YsCRXZYr5DcJ84XHq/me-myself-and-ai-the-situational-awareness-dataset-sad-for" target="_blank" rel="noopener" aria-label="Me, Myself, and AI, Research post">
+       <span class="study-title">Me, Myself, and AI</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+      <a class="format" href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/7537726385a4a6f94321e3adf8bd827e-Abstract-Datasets_and_Benchmarks_Track.html" target="_blank" rel="noopener" aria-label="Me, Myself, and AI, Paper (NeurIPS)">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <small>NeurIPS · 2024</small>
+     </div>
+     <div class="publication study" data-views="research-papers">
+      <a class="study-main" href="https://openreview.net/forum?id=i0tMl7ECsW" target="_blank" rel="noopener" aria-label="Between the Bars, Paper">
+       <span class="study-title">Between the Bars</span><b aria-hidden="true"></b>
+       <span class="format">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>OpenReview · 2024</small>
+     </div>
+     <div class="publication study" data-views="research-posts research-papers">
+      <a class="study-main" href="https://www.lesswrong.com/posts/Ei8q37PB3cAky6kaK/takeaways-from-a-mechanistic-interpretability-project-on" target="_blank" rel="noopener" aria-label="Forbidden Facts, Research post">
+       <span class="study-title">Forbidden Facts</span><b aria-hidden="true"></b>
+       <span class="format">Research post<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+      <a class="format" href="https://arxiv.org/abs/2312.08793" target="_blank" rel="noopener" aria-label="Forbidden Facts, Paper (arXiv)">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <small>arXiv · 2023</small>
+     </div>
+     <div class="publication study" data-views="research-papers">
+      <a class="study-main" href="https://benchmarking-interpretability.csail.mit.edu/" target="_blank" rel="noopener" aria-label="Red Teaming Deep Neural Networks with Feature Synthesis Tools, Project site">
+       <span class="study-title">Red Teaming Deep Neural Networks with Feature Synthesis Tools</span><b aria-hidden="true"></b>
+       <span class="format">Project site<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+      <a class="format" href="https://arxiv.org/abs/2302.10894" target="_blank" rel="noopener" aria-label="Red Teaming Deep Neural Networks with Feature Synthesis Tools, Paper (NeurIPS)">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <small>NeurIPS · 2023</small>
+     </div>
+     <div class="publication study" data-views="research-papers">
+      <a class="study-main" href="https://arxiv.org/abs/2211.10024" target="_blank" rel="noopener" aria-label="Diagnostics for Deep Neural Networks with Automated Copy/Paste Attacks, Paper">
+       <span class="study-title">Diagnostics for Deep Neural Networks with Automated Copy/Paste Attacks</span><b aria-hidden="true"></b>
+       <span class="format">Paper<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+      </a>
+
+      <small>arXiv · 2022</small>
+     </div>
+    </div>
+   </section>
+   <section class="shelf" id="writing" aria-labelledby="writing-title">
+    <div class="heading"><h2 id="writing-title">Writing</h2><a class="plate side archaeopteryx-art" data-animal="archaeopteryx" href="/assets/art/archaeopteryx.webp" aria-label="View Archaeopteryx">
+     <img src="/assets/art/archaeopteryx-small.webp" alt="Archaeopteryx" width="400" height="267" loading="lazy">
+    </a></div>
+    <div class="filters" role="group" aria-label="Writing selection" hidden>
+     <button type="button" data-view="writing" aria-controls="pieces" aria-pressed="true">Highlights</button>
+     <button type="button" data-view="writing-all" aria-controls="pieces" aria-pressed="false">All<span> writing</span></button>
+     <button type="button" data-view="poems" aria-controls="pieces" aria-pressed="false">Poems</button>
+     <button type="button" data-view="fiction" aria-controls="pieces" aria-pressed="false">Fiction</button>
+     <button type="button" data-view="essays" aria-controls="pieces" aria-pressed="false">Essays</button>
+     <button type="button" data-view="short-form" aria-controls="pieces" aria-pressed="false">Short form</button>
+
+    </div>
+    <div id="pieces">
+     <a class="entry" data-views="poems" href="/writing/black-lace-weaver/">
+      <div>
+       <div class="storyname"><span>The Black Lace-Weaver Spider</span><b aria-hidden="true"></b><small>Poem</small></div>
+       <p>They knew their mother through her tight embrace with death,<br>through her slow, heaving breaths and closed eyes,</p>
+      </div>
+     </a>
+     <a class="entry" data-views="fiction writing" data-rank="1" href="/writing/the-apparition/">
+      <div>
+       <div class="storyname"><span>The Apparition</span><b aria-hidden="true"></b><small>Fiction</small></div>
+       <p>And he dreamed, in order to undertake the work, that he needed to understand himself.</p>
+      </div>
+     </a>
+     <a class="entry" data-views="poems writing" data-rank="0" href="/writing/post-memoriam/">
+      <div>
+       <div class="storyname"><span>Post Memoriam</span><b aria-hidden="true"></b><small>Poem</small></div>
+       <p>Sing to me, deathless.</p>
+      </div>
+     </a>
+     <a class="entry" data-views="poems" href="/writing/waking-dreams/">
+      <div>
+       <div class="storyname"><span>The Waking Dreams of a Barista in Caffe Nero</span><b aria-hidden="true"></b><small>Poem</small></div>
+       <p>He ordered just milk.<br>Only milk.</p>
+      </div>
+     </a>
+     <a class="publication" data-views="essays" href="https://www.lesswrong.com/posts/qfAznbsRAPjyb7ami/the-bitter-lesson-for-software" target="_blank" rel="noopener">
+      <span>The bitter lesson for <span class="tail">software<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></span><b aria-hidden="true"></b><small>Essay · Mar 2026</small>
+     </a>
+     <a class="publication" data-views="essays" href="https://www.lesswrong.com/posts/jZeEq5sKeAMf7fCi8/ai-agents-and-painted-facades" target="_blank" rel="noopener">
+      <span>AI agents and painted <span class="tail">facades<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></span><b aria-hidden="true"></b><small>Essay · Aug 2025</small>
+     </a>
+     <a class="tweet" data-views="short-form writing" data-rank="2" href="https://x.com/KaivuHariharan/status/2132512785498333561" target="_blank" rel="noopener">
+      <span>Some pieces I recommended to a non ml background friend of mine trying to get a sense of my views…</span><small>Twitter · Dec 2026<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></small>
+     </a>
+     <a class="tweet" data-views="short-form" href="https://x.com/KaivuHariharan/status/2030106130945565179" target="_blank" rel="noopener">
+      <span>SO(3)/SO(2) obama: uhhh let me be sphere</span><small>Twitter · Mar 2026<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></small>
+     </a>
+    </div>
+    <div class="more">
+     <div class="more-links">
+      <a data-views="writing writing-all essays" href="https://www.lesswrong.com/users/kaivu" target="_blank" rel="noopener">More on LessWrong<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a data-views="writing writing-all poems fiction" href="https://immortalcoils.substack.com" target="_blank" rel="noopener">Immortal Coils on Substack<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a data-views="short-form" href="https://x.com/KaivuHariharan" target="_blank" rel="noopener" hidden>More on Twitter<svg viewBox="0 0 24 24" class="up" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+     </div>
+     <a class="plate side auk-art" data-animal="auk" href="/assets/art/auk.webp" aria-label="View Great auk">
+     <img src="/assets/art/auk-small.webp" alt="Great auk" width="180" height="180" loading="lazy">
+    </a>
+    </div>
+   </section>
+   <footer>
+    <a class="plate side thylacine-art" data-animal="thylacine" href="/assets/art/thylacine.webp" aria-label="View Thylacine">
+     <img src="/assets/art/thylacine-small.webp" alt="Thylacine" width="400" height="200" loading="lazy">
+    </a>
+    <div class="contact-links">
+     <a href="mailto:kaivuhariharan@gmail.com">kaivuhariharan@gmail.com</a><i aria-hidden="true">·</i><a href="mailto:kaivu@metr.org">kaivu@metr.org</a>
+     <i aria-hidden="true">·</i><a href="#top">Back to top ↑</a>
+    </div>
+   </footer>
+  </main>
   </div>
-
-  <script src="script.js"></script>
-</body>
+  <dialog id="animals" aria-label="Illustrations">
+   <button class="exit" aria-label="Close" autofocus>×</button>
+   <figure data-id="anomalocaris" hidden>
+    <img data-src="/assets/art/anomalocaris.webp" alt="Anomalocaris">
+    <figcaption>
+     <h2 id="anomalocaris-name">Anomalocaris</h2>
+     <blockquote id="anomalocaris-quote" cite="https://ucanr.edu/sites/default/files/2020-06/328329.pdf#page=1">“It is advisable to look from the tide pool to the stars and then back to the tide pool again.”</blockquote>
+     <div class="specieslinks">
+      <button class="prev-animal" aria-label="Previous illustration">←</button>
+      <a href="https://ucanr.edu/sites/default/files/2020-06/328329.pdf#page=1" target="_blank" rel="noopener" aria-label="John Steinbeck, The Log from the Sea of Cortez">John Steinbeck</a>
+      <button class="next-animal" aria-label="Next illustration">→</button>
+     </div>
+    </figcaption>
+   </figure>
+   <figure data-id="ankylosaurus" hidden>
+    <img data-src="/assets/art/ankylosaurus.webp" alt="Ankylosaurus">
+    <figcaption>
+     <h2 id="ankylosaurus-name">Ankylosaurus</h2>
+     <blockquote id="ankylosaurus-quote" cite="https://currents.dwrl.utexas.edu/fall01/luesebrink/whain1.html">“Nothing is built on stone; all is built on sand, but we must build as if the sand were stone.”</blockquote>
+     <div class="specieslinks">
+      <button class="prev-animal" aria-label="Previous illustration">←</button>
+      <a href="https://currents.dwrl.utexas.edu/fall01/luesebrink/whain1.html" target="_blank" rel="noopener" aria-label="Jorge Luis Borges, Fragments from an Apocryphal Gospel, 41">Jorge Luis Borges</a>
+      <button class="next-animal" aria-label="Next illustration">→</button>
+     </div>
+    </figcaption>
+   </figure>
+   <figure data-id="archaeopteryx" hidden>
+    <img data-src="/assets/art/archaeopteryx.webp" alt="Archaeopteryx">
+    <figcaption>
+     <h2 id="archaeopteryx-name">Archaeopteryx</h2>
+     <blockquote id="archaeopteryx-quote" cite="https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-iv-331-361">“Non sponte sequor.”</blockquote>
+     <div class="specieslinks">
+      <button class="prev-animal" aria-label="Previous illustration">←</button>
+      <a href="https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-iv-331-361" target="_blank" rel="noopener" aria-label="Virgil, Aeneid, IV.361">Virgil</a>
+      <button class="next-animal" aria-label="Next illustration">→</button>
+     </div>
+    </figcaption>
+   </figure>
+   <figure data-id="auk" hidden>
+    <img data-src="/assets/art/auk.webp" alt="Great auk">
+    <figcaption>
+     <h2 id="auk-name">Great auk</h2>
+     <blockquote id="auk-quote" cite="https://poets.org/poem/thirteen-ways-looking-blackbird">“It was evening all afternoon.”</blockquote>
+     <div class="specieslinks">
+      <button class="prev-animal" aria-label="Previous illustration">←</button>
+      <a href="https://poets.org/poem/thirteen-ways-looking-blackbird" target="_blank" rel="noopener" aria-label="Wallace Stevens, Thirteen Ways of Looking at a Blackbird">Wallace Stevens</a>
+      <button class="next-animal" aria-label="Next illustration">→</button>
+     </div>
+    </figcaption>
+   </figure>
+   <figure data-id="thylacine" hidden>
+    <img data-src="/assets/art/thylacine.webp" alt="Thylacine">
+    <figcaption>
+     <h2 id="thylacine-name">Thylacine</h2>
+     <blockquote id="thylacine-quote" cite="https://www.stereoma-sa.gr/en/p/poetry/the-wild-iris/">“Hear me out: that which you call death
+I remember.”</blockquote>
+     <div class="specieslinks">
+      <button class="prev-animal" aria-label="Previous illustration">←</button>
+      <a href="https://www.stereoma-sa.gr/en/p/poetry/the-wild-iris/" target="_blank" rel="noopener" aria-label="Louise Glück, The Wild Iris">Louise Glück</a>
+      <button class="next-animal" aria-label="Next illustration">→</button>
+     </div>
+    </figcaption>
+   </figure>
+  </dialog>
+ </body>
 </html>
